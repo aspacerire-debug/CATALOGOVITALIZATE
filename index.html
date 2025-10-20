@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Catálogo 3D - Vitalízate Fit</title>
+    <link rel="stylesheet" href="/src/styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/st-pageflip/dist/css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <img id="brandLogo" alt="logo" />
+        <div>
+          <h1 id="brandName">Mi Catálogo</h1>
+          <small id="brandTagline">Edítame en Ajustes → Branding</small>
+        </div>
+      </div>
+      <nav>
+        <a href="/administrador/">Administrar catálogo</a>
+      </nav>
+    </header>
+    <main class="catalogo-wrapper">
+      <aside class="sidebar">
+        <h3>Categorías</h3>
+        <ul id="categoryList"></ul>
+        <h3>Controles</h3>
+        <button id="prevBtn">◀ Anterior</button>
+        <button id="nextBtn">Siguiente ▶</button>
+      </aside>
+      <section class="flipbook">
+        <div id="flipbook" class="pageflip"></div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <small>© <span id="brandNameFooter">Mi Catálogo</span></small>
+    </footer>
+    <script src="https://unpkg.com/st-pageflip/dist/js/pageflip.min.js"></script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

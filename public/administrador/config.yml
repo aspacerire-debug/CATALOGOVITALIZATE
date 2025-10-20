@@ -1,0 +1,40 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/assets/images"
+public_folder: "/assets/images"
+
+collections:
+  - name: "products"
+    label: "Productos"
+    folder: "content/products"
+    format: "json"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Título", name: "title", widget: "string"}
+      - {label: "Descripción", name: "description", widget: "text"}
+      - {label: "Precio", name: "price", widget: "number", required: false}
+      - {label: "Imagen", name: "image", widget: "image", required: false}
+
+  - name: "categories"
+    label: "Categorías"
+    file: "content/categories.json"
+    format: "json"
+    fields:
+      - label: "Listado de categorías"
+        name: "categories"
+        widget: "list"
+        fields:
+          - { label: "Nombre", name: "name", widget: "string" }
+          - { label: "Slug", name: "slug", widget: "string" }
+
+  - name: "settings"
+    label: "Ajustes"
+    file: "content/settings.json"
+    format: "json"
+    fields:
+      - { label: "Marca", name: "brand", widget: "string" }
+      - { label: "Tagline", name: "tagline", widget: "string" }
+      - { label: "Logo", name: "logo", widget: "image", required: false }
